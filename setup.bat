@@ -31,7 +31,7 @@ echo Creating .env file...
 if not exist .env (
     echo OPENAI_API_KEY=your-openai-api-key-here > .env
     echo.
-    echo WARNING: You need to add your OpenAI API key!
+    echo ⚠️  IMPORTANT: You need to add your OpenAI API key!
     echo 1. Get your API key from https://platform.openai.com/api-keys
     echo 2. Edit proxy\.env and replace 'your-openai-api-key-here' with your actual key
     echo 3. Then run start-proxy.bat

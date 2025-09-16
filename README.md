@@ -21,14 +21,15 @@ This Chrome extension creates sophisticated cover letters that sound like strate
 **Our AI-generated cover letters sound like this:**
 > "Your recent Series C funding and expansion into enterprise automation signals a critical inflection point where technical debt could either accelerate or constrain growth. My experience architecting scalable systems at high-growth startups positions me to help you navigate this transition..."
 
-## 🚀 Complete Setup Guide
+## 🚀 Complete Setup Guide (GitHub → Chrome)
 
 ### Step 1: Download the Project
 
-**Option A: Download ZIP**
-1. Click the green "Code" button → "Download ZIP"
-2. Extract the ZIP file to your desired location
-3. Open terminal/command prompt in the extracted folder
+**Option A: Download ZIP (Recommended for beginners)**
+1. Click the green **"Code"** button on this GitHub page
+2. Select **"Download ZIP"**
+3. Extract the ZIP file to your desired location (e.g., Desktop, Documents)
+4. Remember where you extracted it!
 
 **Option B: Clone with Git**
 ```bash
@@ -39,57 +40,81 @@ cd ai-cover-letter-generator
 ### Step 2: Get Your OpenAI API Key
 1. Go to [OpenAI API Keys](https://platform.openai.com/api-keys)
 2. Sign in or create an account
-3. Click "Create new secret key"
-4. Copy the key (starts with `sk-proj-...`)
-5. **Keep this key secure - you'll need it in Step 4**
+3. Click **"Create new secret key"**
+4. Copy the key (starts with `sk-proj-...` or `sk-...`)
+5. **Keep this key secure** - you'll need it in Step 4
 
 ### Step 3: Run Setup Script
 
 **Windows Users:**
-1. Double-click `setup.bat`
-2. Wait for dependencies to install
+1. Navigate to the extracted folder
+2. **Double-click** `setup.bat`
+3. Wait for dependencies to install
+4. When prompted, the script will pause for API key setup
 
 **Mac/Linux Users:**
-1. Open Terminal in the project folder
+1. Open **Terminal** in the project folder
 2. Run: `./setup.sh`
 3. Wait for dependencies to install
+4. When prompted, the script will pause for API key setup
 
 ### Step 4: Add Your API Key
-1. Navigate to the `proxy` folder
-2. Open the `.env` file in any text editor
+1. Navigate to the **`proxy`** folder inside the project
+2. Open the **`.env`** file in any text editor (Notepad, TextEdit, VS Code, etc.)
 3. Replace `your-openai-api-key-here` with your actual API key:
    ```
    OPENAI_API_KEY=sk-proj-your-actual-key-here
    ```
-4. Save the file
+4. **Save** the file
 
 ### Step 5: Start the Proxy Server
 
 **Windows Users:**
-- Double-click `start-proxy.bat`
-- Keep this window open while using the extension
+- **Double-click** `start-proxy.bat`
+- Keep this window **open** while using the extension
 
 **Mac/Linux Users:**
 ```bash
 ./start-proxy.sh
 ```
-- Keep this terminal open while using the extension
+- Keep this terminal **open** while using the extension
 
 ### Step 6: Install Chrome Extension
-1. Open Google Chrome
+1. Open **Google Chrome**
 2. Go to `chrome://extensions/`
 3. Enable **"Developer mode"** (toggle in top-right)
 4. Click **"Load unpacked"**
-5. Navigate to and select the `extension` folder
+5. Navigate to and select the **`extension`** folder (inside the project folder)
 6. The extension icon should appear in your Chrome toolbar
 
 ### Step 7: Start Generating!
-1. Click the extension icon
-2. Fill out your profile (one time setup)
-3. Go to Generate tab
-4. Paste any job description
-5. Click "Generate Cover Letter"
-6. Download your professional PDF!
+1. **Click the extension icon**
+2. **Fill out your profile** (one-time setup)
+3. Go to **Generate tab**
+4. **Paste any job description**
+5. Click **"Generate Cover Letter"**
+6. **Download your professional PDF!**
+
+## 📸 Visual Setup Guide
+
+### Finding the Chrome Extensions Page
+- Type `chrome://extensions/` in your address bar, OR
+- Chrome menu (⋮) → More Tools → Extensions
+
+### Developer Mode
+- Look for the toggle in the **top-right corner**
+- Make sure it's **ON** (blue/enabled)
+
+### Load Unpacked Extension
+- Click the **"Load unpacked"** button (appears after enabling Developer mode)
+- Navigate to your downloaded project folder
+- Select the **`extension`** folder (NOT the root folder)
+- Click "Select" or "Open"
+
+### Verify Installation
+- You should see "Cover Letter Generator" in your extensions list
+- The extension icon should appear in your Chrome toolbar
+- If you don't see the icon, click the puzzle piece (🧩) and pin it
 
 ## 📋 Prerequisites
 
@@ -191,7 +216,7 @@ Modify files in the `extension/` folder and reload the extension in Chrome.
 
 **❌ "Node.js not found" or "npm not found"**
 - Install Node.js from [nodejs.org](https://nodejs.org/)
-- Restart your terminal/command prompt after installation
+- **Restart** your terminal/command prompt after installation
 - Verify with: `node --version` and `npm --version`
 
 **❌ Setup script won't run (Mac/Linux)**
@@ -201,6 +226,8 @@ Modify files in the `extension/` folder and reload the extension in Chrome.
 **❌ "Permission denied" errors**
 - On Mac/Linux: Run `chmod +x *.sh` in the project folder
 - On Windows: Right-click scripts → "Run as administrator"
+
+### Common Usage Issues
 
 **❌ "Failed to generate cover letter"**
 - Check proxy is running (you should see "Server running on http://localhost:8787")

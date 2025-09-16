@@ -2,10 +2,12 @@
 node_modules/
 package-lock.json
 
-# Environment files
+# Environment files (NEVER commit API keys)
 .env
 .env.local
 .env.production
+proxy/.env
+**/.env
 
 # Logs
 *.log
